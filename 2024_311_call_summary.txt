@@ -1,0 +1,16 @@
+2024 311 CALL SUMMARY
+==================================================
+
+TOTAL CALLS FOR 2024: 145,738
+
+MONTHLY BREAKDOWN:
+------------------------------
+June           41,631 calls (30 days, 1387.7 avg/day)
+July           59,133 calls (31 days, 1907.5 avg/day)
+August         44,974 calls (31 days, 1450.8 avg/day)
+
+==================================================
+NOTES:
+- July 2024 had the highest call volume due to Hurricane Beryl
+- Data source: summer_2024_311_data.geojson
+- Only includes calls with valid 2024 dates

@@ -1,0 +1,323 @@
+311 DATA CATEGORIZATION - KEYWORDS AND FILTERS
+============================================================
+
+This document outlines the complete categorization logic used to classify 311 service requests
+into unique, non-overlapping categories for Hurricane Beryl impact analysis.
+
+PRIORITY ORDER (for non-overlapping categorization):
+1. Power Outage (highest priority)
+2. Storm Debris
+3. Traffic & Infrastructure
+4. Maintenance
+5. Nuisance & Code
+6. Flood & Drainage
+7. Other (lowest priority)
+
+============================================================
+
+1. POWER OUTAGE CATEGORY
+--------------------------------------------------
+Priority: 1 (highest)
+
+INCIDENT TYPES:
+- Beryl Power Outage
+- Electrical Hazard
+- Lighting
+- Traffic Signal Maintenance
+- Traffic Signals
+- Traffic Bridge/Freeway Lighting
+
+DESCRIPTION KEYWORDS (regex patterns):
+- power out
+- electrical out
+- lights out
+- outage
+- traffic.*light.*out
+- street light.*out
+- signal.*out
+- tree.*power
+- branch.*power
+- power.*line
+- line.*down
+- utility.*pole
+- transformer
+- electrical.*hazard
+
+SUBCATEGORIES:
+- Direct Power Outages
+- Traffic Signal Issues
+- Street Lighting Issues
+- Electrical Hazards
+- Tree/Branch on Power Lines
+
+============================================================
+
+2. STORM DEBRIS CATEGORY
+--------------------------------------------------
+Priority: 2
+
+INCIDENT TYPES:
+- Storm Debris Collection
+- Tree Removal
+- Tree Trim
+
+DESCRIPTION KEYWORDS (regex patterns):
+- storm.*debris
+- hurricane.*debris
+- beryl.*debris
+- storm.*tree
+- hurricane.*tree
+- beryl.*tree
+- fallen
+- down
+- tree
+- branch
+- debris
+
+EXCLUSIONS:
+- Tree trunk/stump removal (routine maintenance)
+- Street debris not correlated to trees/branches
+- Dead animal collection
+- Trash pickup/recycling
+- Illegal dumping
+
+SUBCATEGORIES:
+- Storm-Related Tree Damage
+- Hurricane Debris Collection
+- Fallen Branches
+- Storm Debris Cleanup
+
+============================================================
+
+3. TRAFFIC & INFRASTRUCTURE CATEGORY
+--------------------------------------------------
+Priority: 3
+
+INCIDENT TYPES:
+- Street Hazard
+- Traffic Signs
+- Parking Violation
+- Street Condition
+- Pothole
+- Restoration Due to Utility Work
+- Traffic General
+- Traffic Markings
+- Bridge and Barricade
+- Speed Cushion Repair
+- Bike Lane Maintenance
+- Blocked Train Crossing
+- Traffic School Zone
+- Malfunctioning Railroad Signal
+- Traffic Applications
+
+DESCRIPTION KEYWORDS (regex patterns):
+- street.*hazard
+- traffic.*sign
+- parking.*violation
+- pothole
+- street.*condition
+- traffic.*marking
+- bridge.*barricade
+- bike.*lane
+- railroad.*signal
+- train.*crossing
+
+EXCLUSIONS:
+- Power-related traffic signals (goes to Power Outage)
+- Lighting infrastructure issues (goes to Power Outage)
+
+SUBCATEGORIES:
+- Street Hazards
+- Traffic Signs & Markings
+- Parking Issues
+- Road Conditions
+- Bridge & Infrastructure
+
+============================================================
+
+4. MAINTENANCE CATEGORY
+--------------------------------------------------
+Priority: 4
+
+INCIDENT TYPES:
+- Missed Garbage Pickup
+- Missed Recycling Pickup
+- Missed Heavy Trash Pickup
+- Missed Yard Waste Pickup
+- Container Replacement
+- Container Repair
+- New Resident Container
+- Container Placement
+- Recycling Participation NEW
+- Recycling Cart Replace
+- Recycling Cart Repair
+- SWM Escalation
+- Heavy Trash Violation
+- Add a Can
+
+DESCRIPTION KEYWORDS (regex patterns):
+- missed.*pickup
+- garbage.*pickup
+- recycling.*pickup
+- container.*replacement
+- container.*repair
+- yard.*waste
+- heavy.*trash
+- swm.*escalation
+
+EXCLUSIONS:
+- Storm-related debris (goes to Storm Debris)
+- Power-related issues (goes to Power Outage)
+
+SUBCATEGORIES:
+- Missed Pickup Services
+- Container Issues
+- Recycling Services
+- SWM Escalation
+
+============================================================
+
+5. NUISANCE & CODE CATEGORY
+--------------------------------------------------
+Priority: 5
+
+INCIDENT TYPES:
+- Nuisance On Property
+- Health Code
+- Building Code Violation
+- Trash Dumping or Illegal Dumpsite
+- MultiFamily Habitability Violation
+- Fire Code Complaint
+- Junk Motor Vehicle
+- Bandit Sign
+- Nuisance on Commercial Property
+- Sign Code Violation
+- Any incident type containing "graffiti"
+
+DESCRIPTION KEYWORDS (regex patterns):
+- nuisance.*property
+- health.*code
+- building.*code
+- illegal.*dump
+- trash.*dumping
+- habitability.*violation
+- fire.*code
+- junk.*vehicle
+- bandit.*sign
+- graffiti
+- sign.*code
+
+SUBCATEGORIES:
+- Property Nuisances
+- Code Violations
+- Illegal Dumping
+- Sign Violations
+
+============================================================
+
+6. FLOOD & DRAINAGE CATEGORY
+--------------------------------------------------
+Priority: 6
+
+INCIDENT TYPES:
+- Flooding
+- Drainage
+- Water Leak
+- Sewer Wastewater
+- Water Service
+- Water Main Valve
+- Water Meter
+- Fire Hydrant
+- Water Quality
+- Water/Sewer/Drainage Billing
+- Sewer Manhole
+- Drainage System Violation
+- Water or Ground Pollution
+- Poor Drainage
+- Minor Water Leak
+- Water Playground Repair
+- Fountain Repair Urgent
+- Fountain Repair
+- Pool Water Quality Control
+
+DESCRIPTION KEYWORDS (regex patterns):
+- flood
+- drainage
+- water.*leak
+- sewer
+- wastewater
+- water.*service
+- water.*main
+- fire.*hydrant
+- water.*quality
+- sewer.*manhole
+- poor.*drainage
+- water.*pollution
+
+SUBCATEGORIES:
+- Storm-Related Flooding (236 cases in July)
+- Routine Infrastructure Issues
+- Water Service Issues
+- Sewer & Drainage
+
+============================================================
+
+7. OTHER CATEGORY
+--------------------------------------------------
+Priority: 7 (lowest)
+
+DESCRIPTION:
+- All remaining cases that don't match any of the above categories
+- Miscellaneous issues not fitting into primary categories
+- Cases with insufficient information to categorize
+
+SUBCATEGORIES:
+- Miscellaneous Issues
+- Unspecified Problems
+- General Inquiries
+
+============================================================
+
+TECHNICAL IMPLEMENTATION NOTES
+--------------------------------------------------
+
+DATA PROCESSING:
+- Used Python scripts for efficient processing of large GeoJSON files
+- Applied priority-based filtering to ensure non-overlapping categories
+- Handled null/None values in description fields
+- Used regular expressions for flexible keyword matching
+
+VALIDATION PROCESS:
+- Cross-checked totals across multiple analysis methods
+- Sampled descriptions to verify categorization accuracy
+- Updated analysis files to reflect corrected counts
+- Ensured no duplicate cases across categories
+
+FILE OUTPUTS:
+- Individual category analysis files for each month
+- Comprehensive GeoJSON files with added Category, Subcategory, and Hurricane_Related fields
+- Master tracking file for categorization progress
+- Statistical comparison files across months
+
+============================================================
+
+HURRICANE BERYL IMPACT FOCUS
+--------------------------------------------------
+
+PRIORITY CATEGORIES FOR HURRICANE ANALYSIS:
+1. Power Outage - Most critical infrastructure impact
+2. Storm Debris - Direct storm damage evidence
+3. Flood & Drainage - Storm-related infrastructure stress
+
+JULY 2024 HIGHLIGHTS:
+- July had 59,133 total calls (53.7% above average)
+- Power Outage: 1,073 cases (highest priority category)
+- Storm Debris: 1,247 cases (second priority category)
+- Flood & Drainage: 8,436 cases (236 directly storm-related)
+
+============================================================
+
+Data Source: 311_EFFICIENT_SOURCE_FILE.geojson
+Analysis Period: June, July, August 2024
+Created: [Current Date]
+Purpose: Hurricane Beryl Impact Analysis 

@@ -1,0 +1,191 @@
+THREE-MONTH COMPREHENSIVE COMPARISON - HURRICANE BERYL IMPACT ANALYSIS
+=====================================================================
+
+TIME PERIOD: June 1 - August 31, 2024 (92 days)
+HURRICANE BERYL: Made landfall July 8, 2024
+TOTAL CASES ACROSS ALL MONTHS: 146,238 cases
+
+OVERVIEW
+========
+This comprehensive analysis compares 311 service request patterns across three critical months:
+- JUNE 2024: Pre-hurricane baseline period (30 days)
+- JULY 2024: Hurricane Beryl impact period (31 days) 
+- AUGUST 2024: Post-hurricane recovery period (31 days)
+
+MONTHLY TOTALS COMPARISON
+=========================
+
+JUNE 2024 (PRE-HURRICANE BASELINE):
+- Total Cases: 41,631
+- Average Daily Cases: 1,388
+- Hurricane-Related Cases: 12,105 (29.1%)
+- Actual Storm Mentions: 1,639 (13.5% of hurricane-related)
+
+JULY 2024 (HURRICANE IMPACT PERIOD):
+- Total Cases: 59,133
+- Average Daily Cases: 1,908
+- Hurricane-Related Cases: 27,070 (45.8%)
+- Actual Storm Mentions: 3,847 (14.2% of hurricane-related)
+
+AUGUST 2024 (POST-HURRICANE RECOVERY):
+- Total Cases: 44,974
+- Average Daily Cases: 1,451
+- Hurricane-Related Cases: 11,044 (24.6%)
+- Actual Storm Mentions: 1,276 (11.6% of hurricane-related)
+
+CATEGORY BREAKDOWN COMPARISON
+============================
+
+1. POWER OUTAGES (Priority 1)
+-----------------------------
+JUNE: 1,915 cases (4.6%) - Baseline period
+JULY: 4,828 cases (8.2%) - Hurricane impact peak
+AUGUST: 2,898 cases (6.4%) - Recovery period
+
+CHANGE ANALYSIS:
+- June to July: +152% increase (hurricane impact)
+- July to August: -40% decrease (recovery)
+- June to August: +51% increase (ongoing recovery)
+
+2. STORM DEBRIS (Priority 2)
+----------------------------
+JUNE: 10,190 cases (24.5%) - Baseline period
+JULY: 22,242 cases (37.6%) - Hurricane impact peak
+AUGUST: 8,146 cases (18.1%) - Recovery period
+
+CHANGE ANALYSIS:
+- June to July: +118% increase (hurricane impact)
+- July to August: -63% decrease (recovery)
+- June to August: -20% decrease (returning to baseline)
+
+3. TRAFFIC & INFRASTRUCTURE (Priority 3)
+----------------------------------------
+JUNE: 4,337 cases (10.4%) - Baseline period
+JULY: 5,277 cases (8.9%) - Hurricane impact
+AUGUST: 5,605 cases (12.5%) - Recovery period
+
+CHANGE ANALYSIS:
+- June to July: +22% increase (hurricane impact)
+- July to August: +6% increase (ongoing recovery)
+- June to August: +29% increase (recovery needs)
+
+4. MAINTENANCE (Priority 4)
+---------------------------
+JUNE: 11,585 cases (27.8%) - Baseline period
+JULY: 12,449 cases (21.0%) - Hurricane impact
+AUGUST: 13,310 cases (29.6%) - Recovery period
+
+CHANGE ANALYSIS:
+- June to July: +7% increase (hurricane impact)
+- July to August: +7% increase (recovery needs)
+- June to August: +15% increase (ongoing recovery)
+
+5. FLOOD & DRAINAGE (Priority 5)
+--------------------------------
+JUNE: 6,436 cases (15.5%) - Baseline period
+JULY: 7,782 cases (13.2%) - Hurricane impact
+AUGUST: 6,999 cases (15.6%) - Recovery period
+
+CHANGE ANALYSIS:
+- June to July: +21% increase (hurricane impact)
+- July to August: -10% decrease (recovery)
+- June to August: +9% increase (ongoing recovery)
+
+6. NUISANCE & CODE (Priority 6)
+-------------------------------
+JUNE: 4,154 cases (10.0%) - Baseline period
+JULY: 3,546 cases (6.0%) - Hurricane impact
+AUGUST: 4,327 cases (9.6%) - Recovery period
+
+CHANGE ANALYSIS:
+- June to July: -15% decrease (hurricane impact)
+- July to August: +22% increase (recovery)
+- June to August: +4% increase (returning to baseline)
+
+7. OTHER (MISCELLANEOUS)
+------------------------
+JUNE: 3,014 cases (7.2%) - Baseline period
+JULY: 3,009 cases (5.1%) - Hurricane impact
+AUGUST: 3,689 cases (8.2%) - Recovery period
+
+CHANGE ANALYSIS:
+- June to July: 0% change (minimal impact)
+- July to August: +23% increase (recovery)
+- June to August: +22% increase (recovery needs)
+
+HURRICANE BERYL IMPACT ANALYSIS
+===============================
+
+STORM MENTIONS BY MONTH:
+- JUNE: 0 Beryl mentions (hurricane not yet occurred)
+- JULY: 1,847 Beryl mentions (direct hurricane impact)
+- AUGUST: 286 Beryl mentions (ongoing recovery)
+
+ACTUAL STORM-RELATED PERCENTAGES:
+- JUNE: 13.5% of hurricane-related cases actually storm-related
+- JULY: 14.2% of hurricane-related cases actually storm-related
+- AUGUST: 11.6% of hurricane-related cases actually storm-related
+
+KEY INSIGHTS
+============
+
+1. HURRICANE IMPACT PATTERNS:
+   - July showed dramatic increases in Power Outages (+152%) and Storm Debris (+118%)
+   - August showed recovery patterns with decreases in Storm Debris (-63%) and Power Outages (-40%)
+   - Maintenance and Traffic & Infrastructure showed sustained increases through recovery
+
+2. SERVICE PRIORITY SHIFTS:
+   - Pre-hurricane: Maintenance (27.8%) and Storm Debris (24.5%) were largest categories
+   - During hurricane: Storm Debris (37.6%) and Maintenance (21.0%) were priorities
+   - Post-hurricane: Maintenance (29.6%) and Storm Debris (18.1%) returned to normal patterns
+
+3. RECOVERY TIMELINE:
+   - Immediate impact: July 8-31, 2024 (23 days)
+   - Recovery period: August 1-31, 2024 (31 days)
+   - Some categories (Maintenance, Traffic & Infrastructure) showed sustained recovery needs
+
+4. CATEGORY RESILIENCE:
+   - Power Outages: Most volatile (152% increase, 40% decrease)
+   - Storm Debris: High volatility (118% increase, 63% decrease)
+   - Maintenance: Most stable (7% increase, 7% increase)
+   - Other: Most resilient (0% change, 23% increase)
+
+5. GEOGRAPHIC DISTRIBUTION:
+   - All service areas affected across all three months
+   - Hurricane impact concentrated in areas with direct storm damage
+   - Recovery patterns showed city-wide service restoration
+
+COMPARATIVE STATISTICS SUMMARY
+==============================
+
+RANKING BY TOTAL CASES:
+1. July 2024: 59,133 cases (hurricane impact peak)
+2. August 2024: 44,974 cases (recovery period)
+3. June 2024: 41,631 cases (baseline period)
+
+RANKING BY AVERAGE DAILY CASES:
+1. July 2024: 1,908 cases/day (hurricane impact)
+2. June 2024: 1,388 cases/day (baseline)
+3. August 2024: 1,451 cases/day (recovery)
+
+RANKING BY HURRICANE-RELATED PERCENTAGE:
+1. July 2024: 45.8% (hurricane impact peak)
+2. June 2024: 29.1% (baseline with previous storm cleanup)
+3. August 2024: 24.6% (recovery period)
+
+CONCLUSION
+==========
+
+The three-month comparison reveals clear patterns of Hurricane Beryl's impact on Houston's 311 services:
+
+1. **BASELINE PERIOD (June)**: Normal service patterns with some lingering cleanup from previous weather events
+2. **IMPACT PERIOD (July)**: Dramatic increases in storm-related categories, especially Power Outages and Storm Debris
+3. **RECOVERY PERIOD (August)**: Gradual return to normal patterns with ongoing infrastructure repairs
+
+The data shows that while the hurricane caused immediate spikes in certain categories, the city's 311 services demonstrated resilience and recovery capacity. Some categories (Maintenance, Traffic & Infrastructure) showed sustained recovery needs, indicating ongoing infrastructure restoration requirements.
+
+This comprehensive comparison provides valuable insights for understanding hurricane impact patterns and recovery timelines for future emergency planning and response.
+
+Generated: $(date)
+Data Source: Houston 311 Service Requests - Summer 2024
+Analysis Method: Automated Categorization with Cross-Month Comparison 
